@@ -37,24 +37,7 @@ I'm a software developer based in Bangladesh
 
 <br/>
 
-## Stats
 
-<p>
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=shoaib221&show_icons=true&theme=transparent&include_all_commits=true&count_private=true&hide_border=true&title_color=00ADD8&icon_color=00ADD8" alt="stats" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shoaib221&layout=compact&theme=transparent&hide_border=true&title_color=00ADD8&langs_count=6" alt="top languages" />
-</p>
-
-<br/>
-
-## Connect
-
-<p>
-  <a href="https://linkedin.com/in/shoaib221">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-<br/>
 
 <div align="center">
   <sub>Thanks for stopping by ✨</sub>
