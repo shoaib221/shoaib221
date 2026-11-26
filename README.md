@@ -12,8 +12,6 @@
 
 I'm a software developer based in Bangladesh
 
-- 📈 &nbsp; Building **Web apps** 
-- 🔭 &nbsp; Currently working with **Javascript** for real-time systems 
 
 <br/>
 
